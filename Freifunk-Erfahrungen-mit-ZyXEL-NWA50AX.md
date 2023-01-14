@@ -128,3 +128,7 @@ Sat Jan 14 16:14:50 CET 2023
 
 ## Auffälligkeiten in den Protokollen der Knoten
 
+Auf dem Knoten Ladenburg-INTAKT-001 läuft ein Prozess `crond` zusätzlich zu `micrond`, nicht aber auf den beiden anderen Knoten. Warum zwei Prozesse für zeitgesteuerte Aufgaben?
+
+Ladenburg-INTAKT-001 konnte offenbar auch die Zeit auf dem Knoten nicht einstellen, so dass die Uhrzeit mehrere Stunden in der Vergangenheit war. Eine manuelle Aktualisierung gegen de.pool.ntp.org lief problemlos.
+
