@@ -95,6 +95,7 @@ Der Knoten ist nicht mehr per ssh erreichbar.
 
 Ladenburg-INTAKT-001 ist wieder per ssh erreichbar, aber nicht per WLAN.
 Die Mesh-Verbindungen werden nicht aufgebaut.
+Siehe [[Protokoll|ladenburg-intakt-001-202301141452]].
 
 ### 2023-01-14 14:56 radio1 manuell disabled Ladenburg-INTAKT-001
 
