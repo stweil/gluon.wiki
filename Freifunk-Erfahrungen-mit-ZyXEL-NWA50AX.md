@@ -1,0 +1,122 @@
+
+# Freifunk-Erfahrungen mit ZyXEL NWA50AX
+
+Die Freifunk-Knoten Ladenburg-INTAKT-001, Ladenburg-INTAKT-002 und
+Ladenburg-INTAKT-003 versorgen mehrere Unterkünfte mit WLAN.
+
+Da am Standort kein DSL verfügbar ist, erfolgt die Anbindung ans
+Internet über Mobilfunk (LTE) mit einer Speedbox 2 der Telekom.
+
+Der Knoten Ladenburg-INTAKT-001 ist per Ethernetkabel am Router
+der Telekom angeschlossen, die beiden anderen Knoten sind per Mesh
+verbunden.
+
+## Ausfälle und sonstige Ereignisse
+
+### 2022-12-23 16:20 Ausfall Ladenburg-INTAKT-001
+
+Der Knoten ist nicht mehr per ssh erreichbar.
+Der angezeigte Speicherverbrauch begann kurz zuvor von 50 MB anzusteigen.
+
+### 2022-12-26 17:00 Manueller Reboot Ladenburg-INTAKT-001
+
+Alle Knoten laufen wieder unauffällig.
+
+### 2023-01-03 16:20 Ausfall Ladenburg-INTAKT-001
+
+Der Knoten ist nicht mehr per ssh erreichbar.
+Das ändert sich gegen 23:20.
+Der angezeigte Speicherverbrauch sprang von 51 MB auf 110 MB.
+
+### 2023-01-04 17:00 Manueller Reboot Ladenburg-INTAKT-001
+
+Alle Knoten laufen wieder unauffällig.
+
+### 2023-01-06 14:00 Ausfall Ladenburg-INTAKT-001
+
+Der Knoten ist nicht mehr per ssh erreichbar.
+Das ändert sich gegen 17:00.
+Der angezeigte Speicherverbrauch sprang von 50 MB auf 113 MB.
+
+### 2023-01-06 18:57 Manueller Reboot Ladenburg-INTAKT-001
+
+Alle Knoten laufen wieder unauffällig.
+
+### 2023-01-07 19:45 Ausfall Ladenburg-INTAKT-002
+
+### 2023-01-09 14:25 Reboot Ladenburg-INTAKT-001
+
+Ladenburg-INTAKT-002 bleibt offline.
+
+### 2023-01-09 14:45 Reboot Ladenburg-INTAKT-002
+
+Alle Knoten laufen wieder unauffällig.
+
+### 2023-01-10 16:30 Ausfall Ladenburg-INTAKT-001
+
+Der Knoten ist nicht mehr per ssh erreichbar.
+
+### 2023-01-12 14:00 Umzug Router und Ladenburg-INTAKT-001
+
+Die Geräte werden in einen anderen Raum gebracht.
+
+### 2023-01-13 11:45 Umzug Router und Ladenburg-INTAKT-001
+
+Die Geräte werden näher am Fenster positioniert.
+
+### 2023-01-13 12:15 Einschalten Router und Ladenburg-INTAKT-001
+
+Die beiden anderen Knoten gehen nicht online.
+Ab 13 Uhr steigt der angezeigte Speicherverbrauch stetig an.
+
+### 2023-01-13 14:15 Ausfall Ladenburg-INTAKT-001
+
+Der Knoten ist nicht mehr per ssh erreichbar.
+
+### 2023-01-13 17:13 Manueller Reboot Speedbox
+
+Ladenburg-INTAKT-001 ist wieder per ssh erreichbar, aber nicht per WLAN.
+Die Mesh-Verbindungen werden nicht aufgebaut.
+
+### 2023-01-13 17:13 Manueller Reboot Ladenburg-INTAKT-001
+
+Kurze Zeit später sind die beiden anderen Knoten wieder online.
+Der angezeigte Speicherverbrauch sinkt von 132 MB auf 50 MB.
+
+Es läuft jetzt ein crond, der vor dem Neustart nicht da war,
+möglicherweise, weil ich zuvor `crontag -e` aufgerufen hatte:
+ 1992 root      1316 S    /usr/sbin/crond -f -c /etc/crontabs -l 5
+
+### 2023-01-13 21:00 Ausfall Ladenburg-INTAKT-001
+
+Der Knoten ist nicht mehr per ssh erreichbar.
+
+### 2023-01-14 14:52 Manueller Reboot Speedbox
+
+Ladenburg-INTAKT-001 ist wieder per ssh erreichbar, aber nicht per WLAN.
+Die Mesh-Verbindungen werden nicht aufgebaut.
+
+### 2023-01-14 14:56 radio1 manuell disabled Ladenburg-INTAKT-001
+
+### 2023-01-14 14:57 Manueller Reboot Ladenburg-INTAKT-001
+
+```
+root@Ladenburg-INTAKT-001:~# date
+Sat Jan 14 10:37:14 CET 2023
+root@Ladenburg-INTAKT-001:~# ntpd -d4 -n -q -p ntp.ffrn.de -p de.pool.ntp.org
+ntpd: 'ntp.ffrn.de' is 2a01:4f8:140:4093::2
+ntpd: 'de.pool.ntp.org' is 81.169.204.195
+ntpd: sending query to 81.169.204.195
+ntpd: sending query to 2a01:4f8:140:4093::2
+ntpd: reply from 81.169.204.195: offset:+20196.094154 delay:0.074595 status:0x24 strat:2 refid:0x5fcc11ed rootdelay:0.017044 reach:0x01
+ntpd: sending query to 81.169.204.195
+ntpd: reply from 81.169.204.195: offset:+20196.117003 delay:0.041126 status:0x24 strat:2 refid:0x5fcc11ed rootdelay:0.017044 reach:0x03
+ntpd: setting time to 2023-01-14 16:14:31.857815 (offset +20196.117003s)
+root@Ladenburg-INTAKT-001:~# date
+Sat Jan 14 16:14:50 CET 2023
+```
+
+### 2023-01-14 17:00 Ausfall Ladenburg-INTAKT-001
+
+## Auffälligkeiten in den Protokollen der Knoten
+
