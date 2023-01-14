@@ -99,7 +99,14 @@ Siehe [[Protokoll|ladenburg-intakt-001-202301141452]].
 
 ### 2023-01-14 14:56 radio1 manuell disabled Ladenburg-INTAKT-001
 
+Siehe [[Protokoll|ladenburg-intakt-001-202301141456]].
+
 ### 2023-01-14 14:57 Manueller Reboot Ladenburg-INTAKT-001
+
+Siehe [[Protokoll|ladenburg-intakt-001-202301141501]].
+
+Wie bereits am Vortag zeigte der Knoten eine falsche Uhrzeit, möglicherweise verursacht durch Ausfall beider Zeitserver ntp.ffrn.de.
+Die Zeit wurde daher manuell korrigiert:
 
 ```
 root@Ladenburg-INTAKT-001:~# date
