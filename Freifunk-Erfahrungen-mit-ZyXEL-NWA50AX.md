@@ -126,6 +126,21 @@ Sat Jan 14 16:14:50 CET 2023
 
 ### 2023-01-14 17:00 Ausfall Ladenburg-INTAKT-001
 
+Der Knoten ist nicht mehr per ssh erreichbar. Das ändert sich gegen 18:40.
+
+### 2023-01-14 19:00 Manueller Reboot Ladenburg-INTAKT-001
+
+Alle Knoten laufen wieder unauffällig.
+
+### 2023-01-15 11:14 Reboot Ladenburg-INTAKT-001
+
+Der Neustart wurde versehentlich durch Versuche mit einem Watchdog-Skript ausgelöst.
+Die Zeit auf dem Knoten war wieder ein paar Stunden zurück.
+Um das dauerhaft zu korrigieren, habe ich zwei zusätzliche Zeitserver konfiguriert.
+Später zusätzlich wie vorgeschlagen
+[Konfiguration für fastd](https://forum.ffrn.de/t/ausfall-freifunk-knoten-mit-unklarer-ursache/3568/17)
+erweitert, damit der Betrieb robuster gegen eventuelle DNS-Störungen der Speedbox 2 wird.
+
 ## Auffälligkeiten in den Protokollen der Knoten
 
 Auf dem Knoten Ladenburg-INTAKT-001 läuft ein Prozess `crond` zusätzlich zu `micrond`, nicht aber auf den beiden anderen Knoten. Warum zwei Prozesse für zeitgesteuerte Aufgaben?
