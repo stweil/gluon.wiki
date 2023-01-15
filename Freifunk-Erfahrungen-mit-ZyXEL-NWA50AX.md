@@ -1,8 +1,10 @@
 
 # Freifunk-Erfahrungen mit ZyXEL NWA50AX
 
-Die Freifunk-Knoten Ladenburg-INTAKT-001, Ladenburg-INTAKT-002 und
-Ladenburg-INTAKT-003 versorgen mehrere Unterkünfte mit WLAN.
+Die Freifunk-Knoten [Ladenburg-INTAKT-001](https://map.ffrn.de/#!/de/map/b8eca3e0f050),
+[Ladenburg-INTAKT-002](https://map.ffrn.de/#!/de/map/b8eca3e0f062) und
+[Ladenburg-INTAKT-003](https://map.ffrn.de/#!/de/map/b8eca3e0f05f)
+versorgen mehrere Unterkünfte mit WLAN.
 
 Da am Standort kein DSL verfügbar ist, erfolgt die Anbindung ans
 Internet über Mobilfunk (LTE) mit einer Speedbox 2 der Telekom.
