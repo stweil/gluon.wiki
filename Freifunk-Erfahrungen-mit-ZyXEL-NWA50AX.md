@@ -143,6 +143,16 @@ Später zusätzlich wie vorgeschlagen
 [Konfiguration für fastd](https://forum.ffrn.de/t/ausfall-freifunk-knoten-mit-unklarer-ursache/3568/17)
 erweitert, damit der Betrieb robuster gegen eventuelle DNS-Störungen der Speedbox 2 wird.
 
+### 2023-01-16 00:15 Ausfall Ladenburg-INTAKT-001
+
+Der Knoten ist nicht mehr per ssh erreichbar. Das ändert sich gegen 01:45.
+Siehe [[Protokoll|ladenburg-intakt-001-202301160657]].
+
+### 2023-01-16 06:58 Manueller Reboot Ladenburg-INTAKT-001
+
+Alle Knoten laufen wieder unauffällig.
+Siehe [[Protokoll|ladenburg-intakt-001-202301160706]].
+
 ## Auffälligkeiten in den Protokollen der Knoten
 
 Auf dem Knoten Ladenburg-INTAKT-001 läuft ein Prozess `crond` zusätzlich zu `micrond`, nicht aber auf den beiden anderen Knoten. Warum zwei Prozesse für zeitgesteuerte Aufgaben? Lösung: `crond` läuft, wenn in `/etc/crontabs` Einträge vorhanden sind, selbst wenn diese leer sind.
