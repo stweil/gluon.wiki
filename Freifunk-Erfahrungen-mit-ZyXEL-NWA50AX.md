@@ -157,6 +157,10 @@ Siehe [[Protokoll|ladenburg-intakt-001-202301160657]].
 Alle Knoten laufen wieder unauffällig.
 Siehe [[Protokoll|ladenburg-intakt-001-202301160706]].
 
+### 2023-01-16 19:30 Ausfall Ladenburg-INTAKT-001
+
+Der Knoten ist nicht mehr per ssh erreichbar. Das ändert sich gegen 20:15.
+
 ## Auffälligkeiten in den Protokollen der Knoten
 
 Auf dem Knoten Ladenburg-INTAKT-001 läuft ein Prozess `crond` zusätzlich zu `micrond`, nicht aber auf den beiden anderen Knoten. Warum zwei Prozesse für zeitgesteuerte Aufgaben? Lösung: `crond` läuft, wenn in `/etc/crontabs` Einträge vorhanden sind, selbst wenn diese leer sind.
