@@ -143,6 +143,10 @@ Später zusätzlich wie vorgeschlagen
 [Konfiguration für fastd](https://forum.ffrn.de/t/ausfall-freifunk-knoten-mit-unklarer-ursache/3568/17)
 erweitert, damit der Betrieb robuster gegen eventuelle DNS-Störungen der Speedbox 2 wird.
 
+### 2023-01-15 21:52 Reboot Ladenburg-INTAKT-001
+
+Der Neustart wurde versehentlich durch Versuche mit einem Watchdog-Skript ausgelöst.
+
 ### 2023-01-16 00:15 Ausfall Ladenburg-INTAKT-001
 
 Der Knoten ist nicht mehr per ssh erreichbar. Das ändert sich gegen 01:45.
