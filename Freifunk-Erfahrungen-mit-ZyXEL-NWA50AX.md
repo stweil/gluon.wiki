@@ -160,6 +160,18 @@ Siehe [[Protokoll|ladenburg-intakt-001-202301160706]].
 ### 2023-01-16 19:30 Ausfall Ladenburg-INTAKT-001
 
 Der Knoten ist nicht mehr per ssh erreichbar. Das ändert sich gegen 20:15.
+Da er (mit Unterbrechung) wieder per ssh erreichbar ist, wird er nicht sofort wieder neu gestartet,
+sondern er werden zuvor ein paar Test gemacht.
+Ausgehende Verbindungen auf IPv4 funktionieren, DNS für IPv4 funktioniert zunächst nicht, später dann doch wieder.
+Es werden mehrere (bis zu 8) Prozesse gesehen, die möglicherweise den Anstieg der Last und des Speicherverbrauchs erklären:
+
+```
+ubus call network.interface notify_proto { "action": 0, "link-up": false, "keep": false, "interface": "wan" }
+```
+
+### 2023-01-16 23:00 Ausfall Ladenburg-INTAKT-001
+
+Der Knoten ist nicht mehr per ssh erreichbar.
 
 ## Auffälligkeiten in den Protokollen der Knoten
 
