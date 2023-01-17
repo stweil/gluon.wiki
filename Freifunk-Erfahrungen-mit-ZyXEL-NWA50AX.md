@@ -172,6 +172,11 @@ ubus call network.interface notify_proto { "action": 0, "link-up": false, "keep"
 ### 2023-01-16 23:00 Ausfall Ladenburg-INTAKT-001
 
 Der Knoten ist nicht mehr per ssh erreichbar.
+Erst am nächsten Tag wird er um 10 Uhr durch den zuvor aktivierten Skript neu gestartet und damit wieder verfügbar.
+
+### 2023-01-16 14:40 Ausfall Ladenburg-INTAKT-001
+
+Der Knoten ist nicht mehr per ssh erreichbar.
 
 ## Auffälligkeiten in den Protokollen der Knoten
 
