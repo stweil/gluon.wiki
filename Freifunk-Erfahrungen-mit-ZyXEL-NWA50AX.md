@@ -184,3 +184,19 @@ Auf dem Knoten Ladenburg-INTAKT-001 läuft ein Prozess `crond` zusätzlich zu `m
 
 Ladenburg-INTAKT-001 konnte offenbar auch die Zeit auf dem Knoten nicht einstellen, so dass die Uhrzeit mehrere Stunden in der Vergangenheit war. Eine manuelle Aktualisierung gegen de.pool.ntp.org lief problemlos. Lösung: zwei weitere Zeitserver konfiguriert, so dass die Zeitsynchronisation jetzt zuverlässiger funktioniert.
 
+## Diagnose-Skript
+
+```
+date
+# batctl br
+batctl n
+batctl if
+# brctl show
+ip a
+ip r
+# ip link
+ip -6 r
+dmesg
+logread
+ps w
+```
