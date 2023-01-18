@@ -238,3 +238,4 @@ ssh -p 4711 root@localhost
 ## Links
 
 * https://wiki.freifunk.net/Mein_Freifunk_funktioniert_nicht_mehr
+* https://ffmuc.net/wiki/doku.php?id=knb:ssh#abfrage_von_konfigurationsdaten
