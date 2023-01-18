@@ -178,6 +178,12 @@ Erst am nächsten Tag wird er um 10 Uhr durch den zuvor aktivierten Skript neu g
 
 Der Knoten ist nicht mehr per ssh erreichbar.
 
+### 2023-01-18 20:50 Ladenburg-INTAKT-001
+
+Der Knoten läuft jetzt schon seit 13 Stunden ohne Ausfall.
+Zur Absicherung ist jetzt eine dauerhafte SSH-Verbindung per IPv4 (also nicht über das Freifunk-VPN) eingerichtet.
+Das 5-GHz-WLAN wurde wieder aktiviert, um zusätzliche Bandbreite für Clients bereitzustellen.
+
 ## Auffälligkeiten in den Protokollen der Knoten
 
 Auf dem Knoten Ladenburg-INTAKT-001 läuft ein Prozess `crond` zusätzlich zu `micrond`, nicht aber auf den beiden anderen Knoten. Warum zwei Prozesse für zeitgesteuerte Aufgaben? Lösung: `crond` läuft, wenn in `/etc/crontabs` Einträge vorhanden sind, selbst wenn diese leer sind.
