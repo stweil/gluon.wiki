@@ -219,7 +219,7 @@ Die so erzeugte Datei .ssh/id_ed25519.pub muss auf dem Diagnoserechner als autho
 Danach SSH-Verbindung vom Knoten zum Diagnoserechner aufbauen:
 
 ```
-ssh -p 4711 -4 -R 127.0.0.1:22222:127.0.0.1:22 user@diagnoserechner sleep 9999999
+ssh -4 -R 127.0.0.1:4711:127.0.0.1:22 user@diagnoserechner sleep 9999999
 ```
 
 Diese Verbindung läuft nicht über das Freifunk-VPN, sondern direkt über IPv4.
