@@ -228,3 +228,7 @@ Jetzt kann der Diagnoserechner den Knoten seinerseits per SSH über IPv4 (und da
 ```
 ssh -p 4711 root@localhost
 ```
+
+## Links
+
+* https://wiki.freifunk.net/Mein_Freifunk_funktioniert_nicht_mehr
