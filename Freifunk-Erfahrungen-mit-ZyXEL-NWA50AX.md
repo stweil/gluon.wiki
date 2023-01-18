@@ -200,3 +200,31 @@ dmesg
 logread
 ps w
 ```
+
+## Diagnoseverbindung
+
+Eine (hoffentlich) dauerhafte SSH-Verbindung für Diagnosezwecke zwischen Freifunk-Knoten
+und einem Diagnoserechner mit fester IPv4-Adresse lässt sich so einrichten:
+
+```
+# Paketquellen aktualisieren.
+opkg update
+# Installation von openssh.
+opkg install openssh-client-utils
+# SSH-Schlüssel erzeugen.
+ssh-keygen -t ed25519
+```
+
+Die so erzeugte Datei .ssh/id_ed25519.pub muss auf dem Diagnoserechner als authorisierter Host eingetragen werden.
+Danach SSH-Verbindung vom Knoten zum Diagnoserechner aufbauen:
+
+```
+ssh -p 4711 -4 -R 127.0.0.1:22222:127.0.0.1:22 user@diagnoserechner sleep 9999999
+```
+
+Diese Verbindung läuft nicht über das Freifunk-VPN, sondern direkt über IPv4.
+Jetzt kann der Diagnoserechner den Knoten seinerseits per SSH über IPv4 (und damit unabhängig vom Freifunk-VPN) erreichen:
+
+```
+ssh -p 4711 root@localhost
+```
