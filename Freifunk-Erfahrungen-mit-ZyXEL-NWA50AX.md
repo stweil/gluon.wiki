@@ -188,6 +188,19 @@ Das 5-GHz-WLAN wurde wieder aktiviert, um zusätzliche Bandbreite für Clients b
 
 Um 11:43 startete der Knoten neu (Auslöser unbekannt) und war danach wieder online.
 
+### 2023-01-19 14:11 Ausfall Ladenburg-INTAKT-001
+
+Die SSH-Verbindung per IPv4 funktionierte noch.
+
+DNS funktioniert nur, wenn bei `nslookup` explizit die Speedbox 2 verwendet wird.
+
+Manueller Neustart von `fastd` nicht möglich, da der Prozess nicht terminiert.
+Nur mit `kill -KILL` ließ er sich zwangsweise beenden.
+Danach war ein Neustart möglich, aber es wurde keine Verbindung zu den Gateways aufgebaut.
+
+Nach manuellem Neustart war der Knoten ab 15:38 wieder im normalen Betrieb, allerdings nur rund eine Minute.
+Erst 16:04 wieder normaler Betrieb nach weiterem Neustart. Vorher war der Knoten nur sporadisch erreichbar.
+
 ## Auffälligkeiten in den Protokollen der Knoten
 
 ### crond
