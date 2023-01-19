@@ -192,11 +192,15 @@ Um 11:43 startete der Knoten neu (Auslöser unbekannt) und war danach wieder onl
 
 ### crond
 
-Auf dem Knoten Ladenburg-INTAKT-001 läuft ein Prozess `crond` zusätzlich zu `micrond`, nicht aber auf den beiden anderen Knoten. Warum zwei Prozesse für zeitgesteuerte Aufgaben? Lösung: `crond` läuft, wenn in `/etc/crontabs` Einträge vorhanden sind, selbst wenn diese leer sind.
+Auf dem Knoten Ladenburg-INTAKT-001 läuft ein Prozess `crond` zusätzlich zu `micrond`, nicht aber auf den beiden anderen Knoten. Warum zwei Prozesse für zeitgesteuerte Aufgaben?
+
+Lösung: `crond` läuft, wenn in `/etc/crontabs` Einträge vorhanden sind, selbst wenn diese leer sind.
 
 ### ntp
 
-Ladenburg-INTAKT-001 konnte offenbar auch die Zeit auf dem Knoten nicht einstellen, so dass die Uhrzeit mehrere Stunden in der Vergangenheit war. Eine manuelle Aktualisierung gegen de.pool.ntp.org lief problemlos. Lösung: zwei weitere Zeitserver konfiguriert, so dass die Zeitsynchronisation jetzt zuverlässiger funktioniert.
+Ladenburg-INTAKT-001 konnte offenbar auch die Zeit auf dem Knoten nicht einstellen, so dass die Uhrzeit mehrere Stunden in der Vergangenheit war. Eine manuelle Aktualisierung gegen de.pool.ntp.org lief problemlos.
+
+Lösung: zwei weitere Zeitserver konfiguriert, so dass die Zeitsynchronisation jetzt zuverlässiger funktioniert.
 
 ### bat0
 
