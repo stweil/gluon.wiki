@@ -184,6 +184,10 @@ Der Knoten läuft jetzt schon seit 13 Stunden ohne Ausfall.
 Zur Absicherung ist jetzt eine dauerhafte SSH-Verbindung per IPv4 (also nicht über das Freifunk-VPN) eingerichtet.
 Das 5-GHz-WLAN wurde wieder aktiviert, um zusätzliche Bandbreite für Clients bereitzustellen.
 
+### 2023-01-19 11:41 Ausfall Ladenburg-INTAKT-001
+
+Um 11:43 startete der Knoten neu (Auslöser unbekannt) und war danach wieder online.
+
 ## Auffälligkeiten in den Protokollen der Knoten
 
 ### crond
@@ -218,6 +222,7 @@ root@Ladenburg-INTAKT-001:/etc/config# uptime
 
 ```
 date
+uptime
 # batctl br
 batctl n
 batctl if
