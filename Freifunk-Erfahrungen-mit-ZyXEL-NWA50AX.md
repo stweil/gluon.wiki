@@ -186,9 +186,21 @@ Das 5-GHz-WLAN wurde wieder aktiviert, um zusätzliche Bandbreite für Clients b
 
 ## Auffälligkeiten in den Protokollen der Knoten
 
+### crond
+
 Auf dem Knoten Ladenburg-INTAKT-001 läuft ein Prozess `crond` zusätzlich zu `micrond`, nicht aber auf den beiden anderen Knoten. Warum zwei Prozesse für zeitgesteuerte Aufgaben? Lösung: `crond` läuft, wenn in `/etc/crontabs` Einträge vorhanden sind, selbst wenn diese leer sind.
 
+### ntp
+
 Ladenburg-INTAKT-001 konnte offenbar auch die Zeit auf dem Knoten nicht einstellen, so dass die Uhrzeit mehrere Stunden in der Vergangenheit war. Eine manuelle Aktualisierung gegen de.pool.ntp.org lief problemlos. Lösung: zwei weitere Zeitserver konfiguriert, so dass die Zeitsynchronisation jetzt zuverlässiger funktioniert.
+
+### bat0
+
+```
+[ 3819.871813] br-client: received packet on bat0 with own address as source address (addr:b8:ec:a3:e0:f0:50, vlan:0)
+```
+
+### busybox
 
 Busybox-Absturz mit fehlerhaftem Nullpointer-Lesezugriff:
 ```
