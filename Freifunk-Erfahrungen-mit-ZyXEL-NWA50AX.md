@@ -190,6 +190,18 @@ Auf dem Knoten Ladenburg-INTAKT-001 läuft ein Prozess `crond` zusätzlich zu `m
 
 Ladenburg-INTAKT-001 konnte offenbar auch die Zeit auf dem Knoten nicht einstellen, so dass die Uhrzeit mehrere Stunden in der Vergangenheit war. Eine manuelle Aktualisierung gegen de.pool.ntp.org lief problemlos. Lösung: zwei weitere Zeitserver konfiguriert, so dass die Zeitsynchronisation jetzt zuverlässiger funktioniert.
 
+Busybox-Absturz mit fehlerhaftem Nullpointer-Lesezugriff:
+```
+root@Ladenburg-INTAKT-001:/etc/config# dmesg
+[83403.895297] do_page_fault(): sending SIGSEGV to dhcpv6.script for invalid read access from 0000000b
+[83403.895320] epc = 0041b29f in busybox[400000+4f000]
+[83403.895356] ra  = 00422463 in busybox[400000+4f000]
+root@Ladenburg-INTAKT-001:/etc/config# date
+Thu Jan 19 08:54:33 CET 2023
+root@Ladenburg-INTAKT-001:/etc/config# uptime 
+ 08:54:40 up 1 day,  1:13,  load average: 0.33, 0.31, 0.33
+```
+
 ## Diagnose-Skript
 
 ```
