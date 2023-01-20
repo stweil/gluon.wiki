@@ -201,6 +201,11 @@ Danach war ein Neustart möglich, aber es wurde keine Verbindung zu den Gateways
 Nach manuellem Neustart war der Knoten ab 15:38 wieder im normalen Betrieb, allerdings nur rund eine Minute.
 Erst 16:04 wieder normaler Betrieb nach weiterem Neustart. Vorher war der Knoten nur sporadisch erreichbar.
 
+### 2023-01-20 18:15 Ausfall Ladenburg-INTAKT-001
+
+Über Reverse SSH ließ sich der Knoten neu starten.
+Testweise Mesh per WLAN um 20:25 deaktiviert mit `iw dev mesh0 mesh leave` gestoppt.
+
 ## Auffälligkeiten in den Protokollen der Knoten
 
 ### crond
