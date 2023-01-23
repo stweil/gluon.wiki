@@ -102,6 +102,11 @@ Siehe [[Protokoll|ladenburg-intakt-001-202301141452]].
 ### 2023-01-14 14:56 radio1 manuell disabled Ladenburg-INTAKT-001
 
 Siehe [[Protokoll|ladenburg-intakt-001-202301141456]].
+Dieses Protokoll zeigt falsche Zeiten an, da die Zeitsynchronisation nicht erfolgte.
+Gegen Ende des Protokolls wird gemeldet, dass der Hauptspeicher ausgeht:
+```
+Sat Jan 14 09:20:21 2023 daemon.err hostapd: Could not set interface client1 flags (UP): Out of memory
+```
 
 ### 2023-01-14 14:57 Manueller Reboot Ladenburg-INTAKT-001
 
