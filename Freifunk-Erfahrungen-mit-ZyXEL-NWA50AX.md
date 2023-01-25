@@ -221,6 +221,10 @@ Die Verbindung für reverse ssh musste manuell gestartet werden,
 da der automatische Start über `/etc/rc.local` zwar `ssh` gestartet hatte,
 aber die Verbindung darüber nicht funktionierte.
 
+### 2023-01-25 19:45 Ausfall Ladenburg-INTAKT-001
+
+Reverse SSH funktioniert, DNS nur über IPv4. Manueller Neustart um 22:30.
+
 ## Auffälligkeiten in den Protokollen der Knoten
 
 ### crond
