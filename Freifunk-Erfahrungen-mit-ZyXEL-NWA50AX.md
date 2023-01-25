@@ -211,6 +211,16 @@ Erst 16:04 wieder normaler Betrieb nach weiterem Neustart. Vorher war der Knoten
 Über Reverse SSH ließ sich der Knoten neu starten.
 Testweise Mesh per WLAN um 20:25 deaktiviert mit `iw dev mesh0 mesh leave` gestoppt.
 
+### 2023-01-24 23:30 Ausfall der Verbindung zum Gateway
+
+Der Ausfall dauerte bis 0:40.
+Danach läuft der Betrieb anscheinend wieder normal, aber nur noch mit einem Mesh-Link.
+Um 7:14 Mesh Knoten nach 4 d 12 h weitgehend ungestörtem Betrieb manuell neu gestartet.
+Nach dem Neustart läuft auch wieder das Mesh mit den beiden weiteren per WLAN angebundenen Knoten.
+Die Verbindung für reverse ssh musste manuell gestartet werden,
+da der automatische Start über `/etc/rc.local` zwar `ssh` gestartet hatte,
+aber die Verbindung darüber nicht funktionierte.
+
 ## Auffälligkeiten in den Protokollen der Knoten
 
 ### crond
@@ -260,7 +270,7 @@ ip r
 ip -6 r
 dmesg
 logread
-ps w
+ps wwww
 ```
 
 ## Diagnoseverbindung
